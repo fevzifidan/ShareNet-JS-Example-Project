@@ -1,16 +1,98 @@
-# React + Vite
+# ShareNet CRUD Uygulaması
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ReactJS + React-Bootstrap ile geliştirilmiş üniversite öğrencilerinin not ve ilan paylaşımında bulunduğu bir web projesi konsepti geliştirilmiştir.
 
-Currently, two official plugins are available:
+## 🚀 Özellikler
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- ✅ Tamamen mock'lanmış backend davranışı
+- ✅ LocalStorage ile veri persist etme
+- ✅ Yeni kullanıcı kaydı
+- ✅ Login işlemi
+- ✅ Not ve İlan paylaşımı
+- ✅ Paylaşılan not ve ilanların güncellenmesi ve silinmesi
+- ✅ Netlify'a deploy edilmiştir.
 
-## React Compiler
+#### 🌐 Netlify Adresi: https://sharenet-js-web-project.netlify.app/login
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📦 Kurulum
 
-## Expanding the ESLint configuration
+```bash
+# Bağımlılıkları yükle
+npm install
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Geliştirme sunucusunu başlat
+npm run dev
+```
+
+## 📁 Proje Yapısı
+
+```
+src/
+|   App.css
+|   App.jsx      
+|   index.css    
+|   main.jsx     
+|   
++---assets       
+|       hero.png 
+|       react.svg
+|       vite.svg 
+|       
++---components
+|   +---Common
+|   |       CategoryBadge.jsx  
+|   |       DriveLinkButton.jsx
+|   |       LoadingSpinner.jsx
+|   |       NoData.jsx        
+|   |       SearchBar.jsx     
+|   |       ShareCard.jsx
+|   |       StatCard.jsx
+|   |
+|   +---Layout
+|   |       AppLayout.jsx
+|   |       AppNavbar.jsx
+|   |
+|   \---Route
+|           GuestRoute.jsx
+|           ProtectedRoute.jsx
+|
++---context
+|       AuthContext.jsx
+|
++---pages
+|   +---Ads
+|   |       AdForm.jsx
+|   |       MyAds.jsx
+|   |       
+|   +---Auth
+|   |       Login.jsx
+|   |       Register.jsx
+|   |
+|   +---Home
+|   |       Home.jsx
+|   |
+|   +---Notes
+|   |       MyNotes.jsx
+|   |       NoteForm.jsx
+|   |
+|   \---NotFound
+|           NotFound.jsx
+|
++---services
+|       api.js
+|       notification.js
+|
+\---styles
+        global.css
+```
+
+## 🔧 Teknolojiler
+
+- **JavaScript**
+- **React-Bootstrap** - Modern Component Library
+- **Vite** - Build tool
+- **Netlify** - Hosting
+
+## 👨‍💻 Geliştirici
+
+Fevzi FİDAN
